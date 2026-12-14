@@ -1,0 +1,17 @@
+{
+  "records": [
+    {
+      "action": "write",
+      "attempt_id": "A1",
+      "build": "stack-7",
+      "business_key": "op-17",
+      "contract": "tickets-v1",
+      "environment": "test-1",
+      "operation_id": "create-17",
+      "outcome": "timeout",
+      "payload_sha256": "f3db20a9f3d935783538007ae03923696b6c7c583b4ac2ca39feb8c49c43dfc0",
+      "replica": "sandbox-A"
+    }
+  ],
+  "schema": "receipt-check/v1"
+}

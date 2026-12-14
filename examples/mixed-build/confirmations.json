@@ -1,0 +1,19 @@
+{
+  "records": [
+    {
+      "attempt_id": "A2",
+      "build": "stack-8",
+      "business_key": "op-17",
+      "commit_id": "C-17",
+      "contract": "tickets-v1",
+      "environment": "test-1",
+      "object_id": "T-17",
+      "operation_id": "create-17",
+      "payload_sha256": "f3db20a9f3d935783538007ae03923696b6c7c583b4ac2ca39feb8c49c43dfc0",
+      "receipt_id": "R-17",
+      "replica": "sandbox-A",
+      "state": "confirmed"
+    }
+  ],
+  "schema": "receipt-check/v1"
+}
